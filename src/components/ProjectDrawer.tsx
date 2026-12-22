@@ -200,16 +200,18 @@ export function ProjectDrawer({ project, onClose }: ProjectDrawerProps) {
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line bg-canvas/80 px-6 py-4">
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-fg transition-opacity hover:opacity-90"
-              >
-                <Github className="h-4 w-4" aria-hidden="true" />
-                Source Code
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </a>
+              {project.githubUrl ? (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-fg transition-opacity hover:opacity-90"
+                >
+                  <Github className="h-4 w-4" aria-hidden="true" />
+                  Source Code
+                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              ) : null}
 
               {project.liveUrl ? (
                 <a

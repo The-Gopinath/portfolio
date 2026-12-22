@@ -118,9 +118,9 @@ export const PORTFOLIO_DATA = {
     {
       id: 'leetcode',
       label: 'LeetCode',
-      handle: 'leetcode.com/u/your-handle',
-      url: 'https://leetcode.com/u/YOUR_LEETCODE_HANDLE',
-      isPlaceholder: true,
+      handle: 'leetcode.com/u/Gopinath__S',
+      url: 'https://leetcode.com/u/Gopinath__S/',
+      isPlaceholder: false,
     },
     {
       id: 'hackerrank',
@@ -203,8 +203,8 @@ export const PORTFOLIO_DATA = {
         'Granular role-based project authorization protects private team workspaces.',
         'Unified activity logging tracks status transitions and comment history.',
       ],
-      githubUrl: 'https://github.com/YOUR_GITHUB_HANDLE/realtime-task-manager',
-      isPlaceholderLink: true,
+      githubUrl: 'https://github.com/The-Gopinath/task-manager',
+      isPlaceholderLink: false,
     },
     {
       id: 'aws-face-attendance',
@@ -246,8 +246,8 @@ export const PORTFOLIO_DATA = {
         'Least-privilege IAM role-based access hardens every service boundary.',
         'Automated weekly reporting and threshold alerts eliminate manual spreadsheet checks.',
       ],
-      githubUrl: 'https://github.com/YOUR_GITHUB_HANDLE/aws-face-attendance',
-      isPlaceholderLink: true,
+      githubUrl: '',
+      isPlaceholderLink: false,
     },
     {
       id: 'multi-doc-rag',
@@ -289,8 +289,8 @@ export const PORTFOLIO_DATA = {
         'Swappable FAISS / ChromaDB vector store design keeps retrieval fast and modular.',
         'Context-grounded prompting noticeably lowers hallucinated answers.',
       ],
-      githubUrl: 'https://github.com/YOUR_GITHUB_HANDLE/multi-doc-rag-system',
-      isPlaceholderLink: true,
+      githubUrl: '',
+      isPlaceholderLink: false,
     },
   ] satisfies ProjectItem[],
 
@@ -325,8 +325,8 @@ export const PORTFOLIO_DATA = {
       title: 'AWS Certified Cloud Practitioner',
       issuer: 'Amazon Web Services',
       credentialCode: 'CLF-C02',
-      verifyUrl: 'https://www.credly.com/badges/YOUR_CLF_C02_BADGE',
-      isPlaceholder: true,
+      verifyUrl: 'https://www.credly.com/badges/4c53b8d5-a72f-4cc0-b395-3d6b6bfdc496/public_url',
+      isPlaceholder: false,
     },
     {
       title: 'AWS Academy Graduate — Cloud Foundations',
